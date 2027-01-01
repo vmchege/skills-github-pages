@@ -1,6 +1,3 @@
----
-title: Victor's Blog
----
 
 <div align="center">
   <h1 style="font-size: 2.5em; background: linear-gradient(90deg, #2563eb, #9333ea); -webkit-background-clip: text; background-clip: text; color: transparent;">
